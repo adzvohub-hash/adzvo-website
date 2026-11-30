@@ -67,7 +67,7 @@ function CareersPage() {
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {values.map(({ icon: Icon, title, text }) => (
             <div key={title} className="rounded-2xl bg-white p-6 shadow-sm border border-navy/10">
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gold/10 border border-gold/20">
+              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gold/10 border border-gold-line/20">
                 <Icon className="h-5 w-5 text-gold-text" strokeWidth={1.5} />
               </div>
               <h3 className="mt-4 text-sm font-bold uppercase tracking-widest text-navy">{title}</h3>
@@ -81,7 +81,7 @@ function CareersPage() {
       <section className="page-shell pb-24">
         <div className="rounded-2xl border border-navy/10 bg-white p-10 lg:p-14">
           <div className="flex items-start gap-4">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gold/10 border border-gold/20">
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gold/10 border border-gold-line/20">
               <Briefcase className="h-5 w-5 text-gold-text" strokeWidth={1.5} />
             </div>
             <div>

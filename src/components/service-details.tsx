@@ -19,7 +19,7 @@ export function ServiceDetails({ slug }: { slug: string }) {
         <div>
           <SectionLabel>About the service</SectionLabel>
           <h2 className="mt-5 font-display text-3xl font-extrabold leading-tight sm:text-4xl">{d.about.heading}</h2>
-          <span aria-hidden className="mt-6 block h-1.5 w-16 rounded-full bg-gold" />
+          <span aria-hidden className="mt-6 block h-1.5 w-16 rounded-full bg-gold-line" />
         </div>
         <div className="space-y-5 text-base leading-relaxed text-slate sm:text-lg">
           {d.about.paragraphs.map((p) => <p key={p.slice(0, 32)}>{p}</p>)}
@@ -34,7 +34,7 @@ export function ServiceDetails({ slug }: { slug: string }) {
         <h2 className="mt-5 font-display text-3xl font-extrabold leading-tight text-navy sm:text-4xl">{d.steps.heading}</h2>
         <ol className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {d.steps.items.map((s, i) => (
-            <li key={s.title} className="flex flex-col rounded-3xl border border-navy/10 bg-off p-6 sm:p-7">
+            <li key={s.title} className="brand-edge-hover flex flex-col rounded-3xl border border-navy/10 bg-off p-6 sm:p-7">
               <span className="font-display text-4xl font-extrabold text-gold-text" aria-hidden>{String(i + 1).padStart(2, "0")}</span>
               <h3 className="mt-4 text-lg font-semibold text-navy">{s.title}</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{s.text}</p>

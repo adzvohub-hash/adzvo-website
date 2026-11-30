@@ -65,7 +65,7 @@ function ProjectsPage() {
             {list.map((p) => {
               const s = serviceOf(p.service);
               return (
-                <article key={p.id} className="group flex flex-col overflow-hidden rounded-3xl border border-navy/10 bg-card shadow-[0_14px_36px_-22px] shadow-navy/30 transition duration-300 hover:-translate-y-1.5 hover:border-gold">
+                <article key={p.id} className="group flex flex-col overflow-hidden rounded-3xl border border-navy/10 bg-card shadow-[0_14px_36px_-22px] shadow-navy/30 transition duration-300 hover:-translate-y-1.5 hover:border-gold-line">
                   <img src={p.image_url || s.image} alt={`${p.title} — ${s.title} project for ${p.client}, ${p.location}`} className="aspect-[4/3] w-full object-cover" loading="lazy" />
                   <div className="flex flex-1 flex-col p-5">
                     <p className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.18em] text-navy/70" style={LOGO_FONT}><span className="size-1.5 shrink-0 rounded-full bg-gold" />{s.title}</p>

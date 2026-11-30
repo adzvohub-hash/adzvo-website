@@ -5,8 +5,8 @@ import { ArrowUpRight } from "lucide-react";
 import frost from "@/assets/animation-frosted.jpg";
 
 const palette = [
-  { name: "Gold", hex: "#F5A524" },
-  { name: "Navy", hex: "#0C1020" },
+  { name: "Sky blue", hex: "#00AAFF" },
+  { name: "Navy", hex: "#0F141B" },
   { name: "Slate", hex: "#373E54" },
   { name: "Off-white", hex: "#F7F8FC" },
 ];

@@ -111,7 +111,7 @@ export function CapabilitySpotlight({ capabilities }: { capabilities: Capability
 
                 <h3 className="relative mt-6 text-lg font-semibold text-white">{title}</h3>
                 <p className="relative mt-2 text-sm leading-relaxed text-white/65">{text}</p>
-                <span className="relative mt-5 block h-0.5 w-8 rounded-full bg-gold transition-all duration-300 group-hover:w-16" />
+                <span className="relative mt-5 block h-0.5 w-8 rounded-full bg-gold-line transition-all duration-300 group-hover:w-16" />
               </div>
             </motion.article>
           ))}

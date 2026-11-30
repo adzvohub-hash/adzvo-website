@@ -94,7 +94,7 @@ function TiltCard({ icon: Icon, title, text, index }: Capability & { index: numb
           {text}
         </p>
         <span
-          className="relative mt-6 block h-0.5 w-8 rounded-full bg-gold transition-all duration-300 group-hover:w-16"
+          className="relative mt-6 block h-0.5 w-8 rounded-full bg-gold-line transition-all duration-300 group-hover:w-16"
           style={{ transform: "translateZ(24px)" }}
         />
       </motion.article>
@@ -155,7 +155,7 @@ export function CapabilityPanels({ capabilities }: { capabilities: Capability[] 
               onMouseEnter={() => setActive(i)}
               onFocus={() => setActive(i)}
               className={`relative min-w-0 basis-0 cursor-pointer overflow-hidden rounded-xl border outline-none transition-[flex-grow,border-color,background-color] duration-700 ease-[cubic-bezier(.22,1,.36,1)] focus-visible:ring-2 focus-visible:ring-gold motion-reduce:transition-none ${
-                on ? "grow-[6] border-gold/60 bg-navy" : "grow border-white/10 bg-white/[0.04]"
+                on ? "grow-[6] border-gold-line/80 bg-navy" : "grow border-white/10 bg-white/[0.04]"
               }`}
               style={
                 on
@@ -215,7 +215,7 @@ export function CapabilityPanels({ capabilities }: { capabilities: Capability[] 
             <div
               key={title}
               className={`overflow-hidden rounded-xl border transition-colors duration-300 ${
-                on ? "border-gold/60 bg-navy" : "border-white/10 bg-white/[0.04]"
+                on ? "border-gold-line/80 bg-navy" : "border-white/10 bg-white/[0.04]"
               }`}
             >
               <button

@@ -113,7 +113,7 @@ function ResourcePage() {
       <>
         <main className="page-shell flex min-h-[60vh] flex-col items-center justify-center gap-6 pb-24 pt-40">
           <h1 className="font-display text-3xl font-extrabold text-navy">Article not found</h1>
-          <Link to="/resources" className="inline-flex items-center gap-2 text-sm font-semibold text-gold hover:underline">
+          <Link to="/resources" className="inline-flex items-center gap-2 text-sm font-semibold text-gold-text hover:underline">
             <ArrowLeft className="h-4 w-4" /> Back to Resources
           </Link>
         </main>

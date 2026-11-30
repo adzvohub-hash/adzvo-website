@@ -102,11 +102,11 @@ function ContactPage() {
               <h3 className="font-display text-3xl font-bold text-navy">Send us an enquiry</h3>
               <p className="pb-2 text-sm text-muted-foreground">We'll get back to you within one business day.</p>
               <div>
-                <label className="mb-1.5 block text-xs font-semibold text-navy/70">Name <span className="text-gold">*</span></label>
+                <label className="mb-1.5 block text-xs font-semibold text-navy/70">Name <span className="text-gold-text">*</span></label>
                 <input required name="name" autoComplete="name" maxLength={120} className={input} placeholder="Your name" aria-label="Name" />
               </div>
               <div>
-                <label className="mb-1.5 block text-xs font-semibold text-navy/70">Email <span className="text-gold">*</span></label>
+                <label className="mb-1.5 block text-xs font-semibold text-navy/70">Email <span className="text-gold-text">*</span></label>
                 <input required name="email" type="email" autoComplete="email" maxLength={160} className={input} placeholder="you@company.com" aria-label="Email" />
               </div>
               <div>
@@ -114,7 +114,7 @@ function ContactPage() {
                 <input name="phone" type="tel" inputMode="tel" autoComplete="tel" maxLength={30} className={input} placeholder="+91 XXXXX XXXXX" aria-label="Phone (optional)" />
               </div>
               <div>
-                <label className="mb-1.5 block text-xs font-semibold text-navy/70">Message <span className="text-gold">*</span></label>
+                <label className="mb-1.5 block text-xs font-semibold text-navy/70">Message <span className="text-gold-text">*</span></label>
                 <textarea required name="message" rows={5} maxLength={3000} className={input} placeholder="Tell us about your project and goals…" aria-label="Project description" />
               </div>
               {/* spam trap: hidden from people, bots fill it in */}

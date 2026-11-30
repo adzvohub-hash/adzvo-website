@@ -50,7 +50,7 @@ function CapabilityCard({ icon: Icon, title, text }: Capability) {
       </span>
       <h3 className="mt-6 text-lg font-semibold text-navy transition-colors duration-300 group-hover:text-primary-foreground">{title}</h3>
       <p className="mt-2 text-sm leading-relaxed text-muted-foreground transition-colors duration-300 group-hover:text-primary-foreground/75">{text}</p>
-      <span className="mt-auto block pt-5"><span className="block h-1 w-8 rounded-full bg-gold transition-all duration-300 group-hover:w-16" /></span>
+      <span className="mt-auto block pt-5"><span className="block h-1 w-8 rounded-full bg-gold-line transition-all duration-300 group-hover:w-16" /></span>
     </motion.div>
   );
 }
@@ -250,7 +250,7 @@ export function ServiceContentBody({ slug }: { slug: string }) {
           ))}
           </div>
         </div>
-        <Link to="/" hash="services" className="mt-6 inline-flex items-center gap-2 border-b-2 border-gold pb-0.5 font-semibold text-navy transition hover:gap-3">All services <ArrowRight className="size-4" /></Link>
+        <Link to="/" hash="services" className="mt-6 inline-flex items-center gap-2 border-b-2 border-gold-line pb-0.5 font-semibold text-gold-text transition hover:gap-3">All services <ArrowRight className="size-4" /></Link>
       </div>
     </section>
   </>;

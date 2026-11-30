@@ -61,13 +61,13 @@ export function AiAutomationPage() {
               <ArrowUpRight className="absolute right-3 top-3 size-4" />
               <div className="absolute inset-x-4 bottom-4">
                 <p className="font-display text-lg">{s.title}</p>
-                <span className="mt-2 block h-0.5 w-8 bg-gold" />
+                <span className="mt-2 block h-0.5 w-8 bg-gold-line" />
               </div>
             </Link>
           ))}
           </div>
         </div>
-        <Link to="/" hash="services" className="mt-6 inline-flex items-center gap-2 border-b-2 border-gold pb-0.5 font-semibold text-navy transition hover:gap-3">All services <ArrowRight className="size-4" /></Link>
+        <Link to="/" hash="services" className="mt-6 inline-flex items-center gap-2 border-b-2 border-gold-line pb-0.5 font-semibold text-gold-text transition hover:gap-3">All services <ArrowRight className="size-4" /></Link>
       </div>
     </section>
   </>;

@@ -181,7 +181,7 @@ export function Hero() {
           <div key={k} aria-hidden={k !== i}
             className={`homepage-hero-copy col-start-1 row-start-1 mx-auto flex w-full max-w-4xl flex-col items-center text-center transition-all duration-[1200ms] ease-out ${k === i ? "translate-y-0 opacity-100 delay-300" : "pointer-events-none translate-y-6 opacity-0"}`}>
             <p className="font-display mt-4 text-[2.4rem] leading-[1.06] min-[400px]:text-5xl sm:leading-[1.04] font-extrabold tracking-normal text-primary-foreground sm:text-6xl lg:text-7xl xl:text-[4.75rem]">{s.title}</p>
-            {s.bar && <div className="mt-4 h-1 w-24 rounded-full bg-gold" />}
+            {s.bar && <div className="mt-4 h-1 w-24 rounded-full brand-bar-on-dark" />}
             <p className="mt-4 max-w-2xl text-[15px] leading-relaxed text-primary-foreground/90 sm:text-lg">{s.body}</p>
             {s.tags.length > 0 && (
               <div className="mt-4 flex flex-wrap justify-center gap-2">
@@ -334,13 +334,13 @@ function Services() {
                 <div
                   className="invisible absolute inset-0 opacity-0 transition-all duration-500 group-hover:visible group-hover:opacity-100 group-focus-visible:visible group-focus-visible:opacity-100"
                   style={{
-                    background: "linear-gradient(180deg, rgba(12,16,32,0.42) 0%, rgba(12,16,32,0.58) 55%, rgba(12,16,32,0.72) 100%)",
+                    background: "linear-gradient(180deg, rgba(15,20,27,0.42) 0%, rgba(15,20,27,0.58) 55%, rgba(15,20,27,0.72) 100%)",
                     backdropFilter: "blur(14px) saturate(150%)",
                     WebkitBackdropFilter: "blur(14px) saturate(150%)",
                   }}
                 >
                  <div className="flex h-full flex-col items-start justify-center p-6 text-primary-foreground" style={{ textShadow: "0 1px 10px rgba(0,0,0,0.35)" }}>
-                  <span className="mb-3 grid shrink-0 place-items-center rounded-xl bg-gold text-navy" style={{ width: 40, height: 40, boxShadow: "0 6px 16px -6px rgba(245,165,36,0.8)" }}>
+                  <span className="mb-3 grid shrink-0 place-items-center rounded-xl bg-gold text-navy" style={{ width: 40, height: 40, boxShadow: "0 6px 16px -6px rgba(15,218,233,0.8)" }}>
                     <Icon className="h-5 w-5" strokeWidth={2} />
                   </span>
                   <p aria-hidden className="font-display text-sm font-bold uppercase tracking-widest text-primary-foreground">{t}</p>

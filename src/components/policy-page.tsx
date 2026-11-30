@@ -41,7 +41,7 @@ export function PolicyPage({ title, intro, sections }: {
           </nav>
         </aside>
         <article className="max-w-3xl min-w-0">
-          <p className="border-l-2 border-gold pl-4 text-sm leading-relaxed text-muted-foreground">Draft for review. These terms should be confirmed against ADZVO’s actual business and data practices before publication.</p>
+          <p className="border-l-2 border-gold-line pl-4 text-sm leading-relaxed text-muted-foreground">Draft for review. These terms should be confirmed against ADZVO’s actual business and data practices before publication.</p>
           <div className="mt-10 space-y-9">
             {sections.map((section, index) => <section key={section.title}>
               <h2 className="text-xl font-semibold">{index + 1}. {section.title}</h2>
