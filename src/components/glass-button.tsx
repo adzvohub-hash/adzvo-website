@@ -10,7 +10,7 @@
  *   size="md" | "sm"
  *
  * Use `as` to render a router Link, <a> or <button>:
- *   <GlassButton as={Link} to="/" hash="contact">Let's Talk <ArrowRight /></GlassButton>
+ *   <GlassButton as={Link} to="/contact">Let's Talk <ArrowRight /></GlassButton>
  *   <GlassButton as="a" href="…" target="_blank">Visit Studio</GlassButton>
  *   <GlassButton as="button" type="submit">Send Enquiry</GlassButton>
  */

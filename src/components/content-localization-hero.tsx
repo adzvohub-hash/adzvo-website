@@ -20,7 +20,7 @@ export function ContentLocalizationHero() {
           <p className="mt-5 text-xs font-bold uppercase tracking-[0.22em] text-navy/70 sm:text-sm" style={LOGO_FONT}>
             One voice. Every culture.
           </p>
-          <GlassButton as={Link} to="/" hash="contact" className="mt-5">Localize Your Story <ArrowUpRight /></GlassButton>
+          <GlassButton as={Link} to="/contact" className="mt-5">Localize Your Story <ArrowUpRight /></GlassButton>
         </div>
 
         <div className="localization-showcase" aria-label="A campaign headline adapted across English, Hindi and Japanese">

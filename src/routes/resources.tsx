@@ -27,8 +27,8 @@ function PostCard({ post }: { post: Post }) {
     return () => clearInterval(t);
   }, [n, i]);
   return (
-    <article className="flex flex-col">
-      <div className="group relative aspect-[4/3] overflow-hidden rounded-2xl bg-navy shadow-[0_14px_36px_-22px] shadow-navy/40">
+    <article className="group flex flex-col overflow-hidden rounded-3xl border border-navy/10 bg-card shadow-[0_14px_36px_-22px] shadow-navy/30 transition duration-300 hover:-translate-y-1.5 hover:border-gold-line">
+      <div className="relative aspect-[4/3] overflow-hidden bg-navy">
         {post.images.map((src, k) => (
           <img key={k} src={src} alt={k === 0 ? post.title : ""} loading="lazy" className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-1000 ease-in-out ${k === i ? "opacity-100" : "opacity-0"}`} />
         ))}
@@ -39,12 +39,16 @@ function PostCard({ post }: { post: Post }) {
           {post.images.map((_, k) => <button key={k} aria-label={`Image ${k + 1}`} onClick={() => setI(k)} className={`h-2 w-2 rounded-full ${k === i ? "bg-gold" : "bg-primary-foreground/50"}`} />)}
         </div>
       </div>
-      <span className="mt-5 w-fit rounded-md bg-gold px-2.5 py-1 text-[11px] font-bold uppercase tracking-[0.16em] text-navy" style={LOGO_FONT}>{post.tag}</span>
-      <h2 className="mt-3 font-display text-lg font-bold leading-snug text-navy">{post.title}</h2>
-      <p className="mt-2 flex-1 text-sm text-muted-foreground">{post.excerpt}</p>
-      <GlassButton as={Link} to="/resources/$slug" params={{ slug: post.id }} variant="secondary" size="sm" className="mt-4 self-start">
-        Read More <ArrowUpRight className="h-4 w-4" />
-      </GlassButton>
+      <div className="flex flex-1 flex-col p-5">
+        <p className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.18em] text-navy/70" style={LOGO_FONT}><span className="size-1.5 shrink-0 rounded-full bg-gold" />{post.tag}</p>
+        <h2 className="mt-3 font-display text-lg font-bold leading-snug text-navy">{post.title}</h2>
+        <p className="mt-2 text-sm text-muted-foreground">{post.excerpt}</p>
+        <div className="mt-auto flex gap-2 pt-5">
+          <GlassButton as={Link} to="/resources/$slug" params={{ slug: post.id }} size="sm">
+            Read More <ArrowUpRight className="h-4 w-4" />
+          </GlassButton>
+        </div>
+      </div>
     </article>
   );
 }
@@ -75,7 +79,7 @@ function ResourcesPage() {
             <button key={t} onClick={() => setTag(t)} aria-pressed={t === tag} className={`rounded-xl border px-5 py-2.5 text-sm font-semibold shadow-lg shadow-navy/10 transition ${t === tag ? "border-gold bg-gold text-navy" : "border-navy/10 bg-card text-navy hover:border-gold"}`}>{t}</button>
           ))}
         </div>
-        <section className="page-shell mt-12 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        <section className="page-shell mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {list.map((p) => <PostCard key={p.title} post={p} />)}
         </section>
       </main>

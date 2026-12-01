@@ -184,14 +184,9 @@ export function Hero() {
             {s.bar && <div className="mt-4 h-1 w-24 rounded-full brand-bar-on-dark" />}
             <p className="mt-4 max-w-2xl text-[15px] leading-relaxed text-primary-foreground/90 sm:text-lg">{s.body}</p>
             {s.tags.length > 0 && (
-              <div className="mt-4 flex flex-wrap justify-center gap-2">
-                {s.tags.map((t) => (
-                  <LiquidGlass key={t} as="span" tint="clear" radius={12} refraction={12} elasticity={0.08}
-                    contentClassName="px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider">
-                    {t}
-                  </LiquidGlass>
-                ))}
-              </div>
+              <p className="mt-5 text-[12px] font-semibold uppercase tracking-[0.22em] text-white/80">
+                {s.tags.join("  ·  ")}
+              </p>
             )}
             <div className="mt-6 flex w-full max-w-[22rem] flex-col items-stretch gap-3 sm:w-auto sm:max-w-none sm:flex-row sm:flex-wrap sm:items-center sm:justify-center sm:gap-4">
               <GlassButton as="a" href="/contact" className="w-full sm:w-auto">{s.cta} <ArrowRight /></GlassButton>

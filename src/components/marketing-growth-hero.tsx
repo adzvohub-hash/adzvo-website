@@ -22,7 +22,7 @@ export function MarketingGrowthHero() {
           <p className="mt-5 text-xs font-bold uppercase tracking-[0.22em] text-navy/70 sm:text-sm" style={LOGO_FONT}>
             Turn attention into measurable growth
           </p>
-          <GlassButton as={Link} to="/" hash="contact" className="mt-5">Grow With Us <ArrowUpRight /></GlassButton>
+          <GlassButton as={Link} to="/contact" className="mt-5">Grow With Us <ArrowUpRight /></GlassButton>
         </div>
 
         <div className="marketing-showcase" aria-label="Illustrative marketing performance dashboard">

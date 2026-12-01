@@ -14,7 +14,7 @@ export function ServiceDetails({ slug }: { slug: string }) {
   if (!d) return null;
   return <>
     {/* About the service */}
-    <section className="bg-off py-16 text-navy sm:py-20">
+    <section className="adz-sec-b py-16 text-navy sm:py-20">
       <div className="page-shell grid gap-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-16">
         <div>
           <SectionLabel>About the service</SectionLabel>
@@ -28,14 +28,14 @@ export function ServiceDetails({ slug }: { slug: string }) {
     </section>
 
     {/* How we work */}
-    <section className="bg-background py-16 sm:py-20">
+    <section className="adz-sec-a py-16 sm:py-20">
       <div className="page-shell">
         <SectionLabel>How we work</SectionLabel>
         <h2 className="mt-5 font-display text-3xl font-extrabold leading-tight text-navy sm:text-4xl">{d.steps.heading}</h2>
         <ol className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {d.steps.items.map((s, i) => (
             <li key={s.title} className="brand-edge-hover flex flex-col rounded-3xl border border-navy/10 bg-off p-6 sm:p-7">
-              <span className="font-display text-4xl font-extrabold text-gold-text" aria-hidden>{String(i + 1).padStart(2, "0")}</span>
+              <span className="font-display text-4xl font-extrabold text-navy/25" aria-hidden>{String(i + 1).padStart(2, "0")}</span>
               <h3 className="mt-4 text-lg font-semibold text-navy">{s.title}</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{s.text}</p>
             </li>
@@ -45,7 +45,7 @@ export function ServiceDetails({ slug }: { slug: string }) {
     </section>
 
     {/* Who it's for */}
-    <section className="bg-off py-16 text-navy sm:py-20">
+    <section className="adz-sec-b py-16 text-navy sm:py-20">
       <div className="page-shell grid gap-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-16">
         <div>
           <SectionLabel>Who it's for</SectionLabel>
@@ -63,7 +63,7 @@ export function ServiceDetails({ slug }: { slug: string }) {
     </section>
 
     {/* Questions people ask */}
-    <section className="bg-background py-16 sm:py-20">
+    <section className="adz-sec-a py-16 sm:py-20">
       <div className="page-shell mx-auto max-w-4xl">
         <SectionLabel>Questions people ask</SectionLabel>
         <h2 className="mt-5 font-display text-3xl font-extrabold leading-tight text-navy sm:text-4xl">{d.faqs.heading}</h2>

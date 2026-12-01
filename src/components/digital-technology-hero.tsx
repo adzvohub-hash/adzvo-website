@@ -22,7 +22,7 @@ export function DigitalTechnologyHero() {
           <p className="mt-5 text-xs font-bold uppercase tracking-[0.22em] text-navy/70 sm:text-sm" style={LOGO_FONT}>
             Digital experiences built to perform
           </p>
-          <GlassButton as={Link} to="/" hash="contact" className="mt-5">Talk to an Expert <ArrowUpRight /></GlassButton>
+          <GlassButton as={Link} to="/contact" className="mt-5">Talk to an Expert <ArrowUpRight /></GlassButton>
         </div>
 
         <div className="digital-showcase" aria-label="Digital product interface concept">

@@ -22,6 +22,7 @@ import { GlassButton } from "@/components/glass-button";
 import { useEffect, useRef, useState, type ReactNode, type RefObject } from "react";
 import { ArrowDown, ArrowRight, Check, Eye, Handshake, Target } from "lucide-react";
 import { Footer } from "@/components/site-footer";
+import { forceDark } from "@/lib/theme";
 /* Chapter background photos: R2 link from the admin first, built-in image as fallback. */
 import { ABOUT_IMAGE_SLOTS } from "@/lib/about-images";
 import { loadSiteMedia } from "@/lib/site-media";
@@ -71,6 +72,8 @@ const REVEAL = "opacity-0 translate-y-6 transition-all duration-700 ease-out [&.
 
 /* ─── Page ───────────────────────────────────────────────────────────── */
 function AboutPage() {
+  // The About page is always shown in dark; the theme toggle still saves the visitor's choice for other pages.
+  useEffect(() => { forceDark(true); return () => forceDark(false); }, []);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const chapterRefs = useRef<(HTMLElement | null)[]>([]);
   const progressRef = useRef<HTMLDivElement>(null);

@@ -49,7 +49,7 @@ function ServicePage() {
       <p><SectionLabel>Coming soon</SectionLabel></p>
       <h2 className="mt-5 font-display text-3xl font-extrabold text-navy">More details are on the way.</h2>
       <p className="mt-4 max-w-xl text-muted-foreground">Our {service.title.toLowerCase()} page is taking shape. In the meantime, let’s talk about your project.</p>
-      <GlassButton as={Link} to="/" hash="contact" className="mt-8">Start a Conversation <ArrowRight /></GlassButton>
+      <GlassButton as={Link} to="/contact" className="mt-8">Start a Conversation <ArrowRight /></GlassButton>
     </section>}
     <Footer />
   </main>;

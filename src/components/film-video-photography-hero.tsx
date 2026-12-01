@@ -23,7 +23,7 @@ export function FilmVideoPhotographyHero() {
           <p className="mt-5 text-xs font-bold uppercase tracking-[0.22em] text-navy/70 sm:text-sm" style={LOGO_FONT}>
             Bring your story into focus
           </p>
-          <GlassButton as={Link} to="/" hash="contact" className="mt-5">Start a Production <ArrowUpRight /></GlassButton>
+          <GlassButton as={Link} to="/contact" className="mt-5">Start a Production <ArrowUpRight /></GlassButton>
         </div>
 
         <div className="film-showcase" aria-label="Cinematic production frame and film stills">

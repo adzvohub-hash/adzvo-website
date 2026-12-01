@@ -32,7 +32,7 @@ export function AiAutomationHero() {
           <p className="mt-5 text-xs font-bold uppercase tracking-[0.22em] text-navy/70 sm:text-sm" style={LOGO_FONT}>
             Smarter business starts with AI
           </p>
-          <GlassButton as={Link} to="/" hash="contact" className="mt-5">Talk to an AI Expert <ArrowUpRight /></GlassButton>
+          <GlassButton as={Link} to="/contact" className="mt-5">Talk to an AI Expert <ArrowUpRight /></GlassButton>
         </div>
 
         <div className="automation-showcase" aria-label="Illustrative intelligent workflow from business inputs through AI reasoning to automated action">

@@ -188,7 +188,7 @@ export function ServiceContentBody({ slug }: { slug: string }) {
   if (!body) return null;
   const others = servicePages.filter((s) => s.slug !== slug);
   return <>
-    <section className="bg-background py-16 sm:py-20">
+    <section className="adz-sec-a py-16 sm:py-20">
       <div className="page-shell">
         <p className="mx-auto max-w-3xl text-center leading-relaxed text-muted-foreground">{body.intro}</p>
         {/* key={slug}: moving between service pages reuses this component, and the scroll-in
@@ -227,14 +227,14 @@ export function ServiceContentBody({ slug }: { slug: string }) {
           <SectionLabel light>Start a Project</SectionLabel>
           <h2 className="mt-6 font-display text-4xl font-extrabold leading-tight sm:text-5xl">{body.ctaTitle[0]}<br /><Highlight dark>{body.ctaTitle[1]}</Highlight></h2>
           {body.ctaText && <p className="mt-6 max-w-md text-primary-foreground/85">{body.ctaText}</p>}
-          <GlassButton as={Link} to="/" hash="contact" className="mt-8">{body.ctaLabel} <ArrowRight /></GlassButton>
+          <GlassButton as={Link} to="/contact" className="mt-8">{body.ctaLabel} <ArrowRight /></GlassButton>
     </CtaBand>
 
-    <section className="bg-off py-16 text-navy sm:py-20">
+    <section className="adz-sec-b py-16 text-navy sm:py-20">
       <div className="page-shell">
         <SectionLabel>Explore More</SectionLabel>
         <h2 className="mt-5 font-display text-4xl font-extrabold">Other <Highlight>Services</Highlight></h2>
-        <div className="mt-10 overflow-hidden pb-4">
+        <div className="svc-marquee-fade mt-10 overflow-hidden pb-4">
           <div className="ai-services-track flex w-max gap-5">
           {[...others, ...others].map((s, i) => (
             <Link key={`${s.slug}-${i}`} to="/services/$service" params={{ service: s.slug }} aria-hidden={i >= others.length || undefined} tabIndex={i >= others.length ? -1 : undefined}

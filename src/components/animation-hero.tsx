@@ -24,7 +24,7 @@ export function AnimationHero() {
           <SectionLabel>ADZVO Services</SectionLabel>
           <h1 id="animation-title" className="mt-5 font-display text-4xl font-extrabold leading-tight text-navy sm:text-5xl lg:text-6xl">Animation <Highlight>& Content</Highlight></h1>
           <p className="mt-5 text-xs font-bold uppercase tracking-[0.22em] text-navy/70 sm:text-sm" style={LOGO_FONT}>Make every frame move with purpose</p>
-          <GlassButton as={Link} to="/" hash="contact" className="mt-5">Create With Us <ArrowUpRight /></GlassButton>
+          <GlassButton as={Link} to="/contact" className="mt-5">Create With Us <ArrowUpRight /></GlassButton>
         </div>
         <div className="animation-gallery">
           {artwork.map((item, index) => (

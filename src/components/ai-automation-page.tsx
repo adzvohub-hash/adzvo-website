@@ -26,14 +26,14 @@ export function AiAutomationPage() {
   return <>
     <AiAutomationHero />
 
-    <section className="bg-background py-20">
+    <section className="adz-sec-a py-20">
       <p className="page-shell mx-auto max-w-4xl text-center text-lg leading-relaxed text-muted-foreground">
         We turn artificial intelligence into a practical advantage for your business. We help you identify the right AI opportunities, create high-quality content, streamline creative production, and automate repetitive processes. Whether you are exploring AI for the first time or ready to scale existing solutions, we make adoption simple, strategic, and results-driven.
       </p>
       <div className="page-shell mt-16">
         <GlowGrid items={offerings} />
         <div className="mt-12 text-center">
-          <GlassButton as={Link} to="/" hash="contact">Talk to an AI Expert <ArrowRight /></GlassButton>
+          <GlassButton as={Link} to="/contact">Talk to an AI Expert <ArrowRight /></GlassButton>
         </div>
       </div>
     </section>
@@ -44,14 +44,14 @@ export function AiAutomationPage() {
           <SectionLabel light>Start a Project</SectionLabel>
           <h2 className="mt-6 font-display text-4xl font-extrabold leading-tight sm:text-5xl">Ready to work<br /><Highlight dark>smarter with AI?</Highlight></h2>
           <p className="mt-6 text-primary-foreground/85">Let's turn your ideas into intelligent solutions.</p>
-          <GlassButton as={Link} to="/" hash="contact" className="mt-8">Start Your AI Journey <ArrowRight /></GlassButton>
+          <GlassButton as={Link} to="/contact" className="mt-8">Start Your AI Journey <ArrowRight /></GlassButton>
     </CtaBand>
 
-    <section className="bg-off py-16 text-navy sm:py-20">
+    <section className="adz-sec-b py-16 text-navy sm:py-20">
       <div className="page-shell">
         <SectionLabel>Explore More</SectionLabel>
         <h2 className="mt-5 font-display text-4xl font-extrabold">Other <Highlight>Services</Highlight></h2>
-        <div className="mt-10 overflow-hidden pb-4">
+        <div className="svc-marquee-fade mt-10 overflow-hidden pb-4">
           <div className="ai-services-track flex w-max gap-5">
           {[...others, ...others].map((s, i) => (
             <Link key={`${s.slug}-${i}`} to="/services/$service" params={{ service: s.slug }} aria-hidden={i >= others.length || undefined} tabIndex={i >= others.length ? -1 : undefined}

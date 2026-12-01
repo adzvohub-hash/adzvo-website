@@ -30,8 +30,10 @@
           var t = localStorage.getItem("adzvo-theme");
           if (t !== "light" && t !== "dark") t = "light"; // light by default; dark only when the visitor picks it
           var r = document.documentElement;
-          r.classList.toggle("dark", t === "dark");
-          r.style.colorScheme = t;
+          // the About page is always dark (see src/lib/theme.ts forceDark)
+          var dark = t === "dark" || location.pathname.indexOf("/about") === 0;
+          r.classList.toggle("dark", dark);
+          r.style.colorScheme = dark ? "dark" : "light";
         } catch (e) {}
       })();
     </script>

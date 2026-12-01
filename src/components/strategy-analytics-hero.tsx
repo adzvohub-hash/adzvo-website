@@ -20,7 +20,7 @@ export function StrategyAnalyticsHero() {
           <p className="mt-5 text-xs font-bold uppercase tracking-[0.22em] text-navy/70 sm:text-sm" style={LOGO_FONT}>
             Clarity for every next move
           </p>
-          <GlassButton as={Link} to="/" hash="contact" className="mt-5">Build Your Roadmap <ArrowUpRight /></GlassButton>
+          <GlassButton as={Link} to="/contact" className="mt-5">Build Your Roadmap <ArrowUpRight /></GlassButton>
         </div>
 
         <div className="strategy-showcase" aria-label="Illustrative market positioning matrix and strategic insight radar">
